@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\handle_guard.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\cppsdk.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\helpers.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\portable_executable.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\binary_file.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\memory.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\injection\manual_mapper.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\basic.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\remote.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\local.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\traits.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\block.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\thread.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\memory\scanner.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\renderer\dx9.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\module.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\injection\load_library.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\overlay\utils.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\overlay\overlay.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\renderer\dx9_old.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\VMProtectSDK.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cppsdk\vmprotect.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)vcpkg.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="$(MSBuildThisFileDirectory)cppsdk\VMProtectSDK64.lib" />
+  </ItemGroup>
+</Project>
